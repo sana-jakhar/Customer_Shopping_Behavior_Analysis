@@ -46,7 +46,7 @@ This project analyses 3,900 retail customer transactions to understand spending 
 
 ## Dashboard Preview
 
-![Customer Behavior Dashboard](dashboard.png)https://github.com/sana-jakhar/Customer_Shopping_Behavior_Analysis/blob/main/Dashboard.png
+![Customer Behavior Dashboard](Dashboard.png)
 
 The dashboard includes slicers for subscription status, gender, category and shipping type.
 
