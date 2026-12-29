@@ -46,20 +46,9 @@ This project analyses 3,900 retail customer transactions to understand spending 
 
 ## Dashboard Preview
 
-![Customer Behavior Dashboard](Dashboard.png)
+![Customer Behavior Dashboard](Dashboar_Screenshot.png)
 
 The dashboard includes slicers for subscription status, gender, category and shipping type.
-
-## Repository Structure
-
-```
-├── README.md
-├── Customer_Shopping_Behavior_Dataset.csv
-├── 01_Python_Analysis.ipynb
-├── 02_SQL_Queries.sql
-├── 03_Power_BI_Dashboard.pbix
-└── dashboard.png
-```
 
 ## How to Run
 
