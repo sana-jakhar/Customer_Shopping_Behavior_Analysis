@@ -25,7 +25,7 @@ This project analyses 3,900 retail customer transactions to understand spending 
 
 ## Dataset
 
-3,900 records and 18 columns covering customer demographics, items purchased, purchase amount, review rating, subscription status, shipping type, discount usage and purchase history. The dataset was provided with the tutorial used for this project.
+`00_Dataset.csv`: 3,900 records and 18 columns covering customer demographics, items purchased, purchase amount, review rating, subscription status, shipping type, discount usage and purchase history. The dataset was provided with the tutorial used for this project.
 
 ## Project Workflow
 
@@ -44,17 +44,39 @@ This project analyses 3,900 retail customer transactions to understand spending 
 - **Hats, Sneakers and Coats have the highest discount rates**, with roughly half of their purchases discounted.
 - The highest-rated items are **Gloves, Sandals and Boots** (about 3.8 out of 5).
 
+## Business Recommendations
+
+- **Review the subscription benefits**, since subscribers do not spend more per purchase than non-subscribers.
+- **Check whether heavy discounting pays off** on Hats, Sneakers and Coats, where about half of all purchases are discounted.
+- **Focus stock and promotions on Clothing**, the category that brings in the most revenue.
+- **Look for ways to attract more female customers**, who generate about a third of revenue.
+
 ## Dashboard Preview
 
 ![Customer Behavior Dashboard](Dashboard_Screenshot.png)
 
 The dashboard includes slicers for subscription status, gender, category and shipping type.
 
+## Repository Structure
+
+```
+├── 00_Dataset.csv
+├── 01_Python_Analysis.ipynb
+├── 02_SQL_Queries.sql
+├── 03_Power_BI_Dashboard.pbix
+├── Dashboard_Screenshot.png
+└── README.md
+```
+
 ## How to Run
 
-1. Run `01_Python_Analysis.ipynb` to clean the data and load the `customer` table into PostgreSQL (update the connection details in the notebook).
+1. Run `01_Python_Analysis.ipynb` to clean the data and load the `customer` table into PostgreSQL (the notebook reads `00_Dataset.csv`; update the connection details in the notebook).
 2. Run the queries in `02_SQL_Queries.sql` on that table.
 3. Open `03_Power_BI_Dashboard.pbix` in Power BI Desktop.
+
+## Limitations
+
+- The dataset is a practice dataset provided with the tutorial, so the findings illustrate the analysis and don't describe a real business.
 
 ## Learning Reference
 
